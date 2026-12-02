@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dronewheel plugin</title>
+    <meta name="description" content="Dronewheel for your DAW: one plugin, a wheel of modules. Start with SampleWheel, the video sampler." />
+    <meta property="og:title" content="Dronewheel plugin" />
+    <meta property="og:description" content="One plugin, a wheel of modules. Start with SampleWheel: chop any video onto twelve pads and play the sound and the picture together in your DAW." />
+    <meta property="og:image" content="https://www.wheelverseaudio.com/samplewheel/plugin-og.jpg" />
+    <meta property="og:url" content="https://www.wheelverseaudio.com/plugin/" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="/get/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/site.css" />
+    <script>
+      // THE BUY LINK for the SampleWheel module (empty = "Coming soon"). Each new module gets its own.
+      var BUY_URL = 'https://buy.stripe.com/3cI3cw9d25WCaZK7qe3ks00'; // Stripe Payment Link, $29, Managed Payments (2026-11-25)
+    </script>
+  </head>
+  <body>
+    <header class="nav"><div class="wrap">
+      <a class="brand" href="/">WHEELVERSE AUDIO</a><span class="sp"></span>
+      <a class="link" href="/dronewheel/">Dronewheel</a>
+      <a class="link" href="/plugin/" aria-current="page">Plugin</a>
+      <a class="link" href="/support/">Support</a>
+      <a class="pill" href="/app/">Sign in</a>
+    </div></header>
+
+    <main class="wrap">
+      <section class="hero">
+        <p class="kicker"><b style="color: var(--yellow)">DRONE</b>WHEEL PLUGIN</p>
+        <h1>One plugin, a wheel of modules.</h1>
+        <p>Dronewheel for your DAW. Add the modules you want and play them all from one window. It starts with SampleWheel, the video sampler.</p>
+      </section>
+      <img class="plugin" src="/img/samplewheel-plugin.png" width="1161" height="724" alt="The SampleWheel module in a DAW: a wheel of twelve pads round a video, the chop and play mode dials, and the phone project's clips." />
+
+      <section class="block" style="margin-top: 64px">
+        <p class="cap">MODULES</p>
+        <div class="cards">
+          <div class="card">
+            <p class="kicker" style="margin: 0"><b style="color: var(--yellow)">SAMPLE</b>WHEEL</p>
+            <h3>The video sampler</h3>
+            <p>Chop any video onto a wheel of twelve pads and play the sound and the picture together.</p>
+            <div class="price">$29 <small>one time</small></div>
+            <p>Yours to keep, with every update. Sign in with the email you buy with.</p>
+            <div class="btns"><a class="btn" id="buy" aria-disabled="true">Coming soon</a></div>
+          </div>
+          <div class="card">
+            <h3>Every module with Dronewheel Pro</h3>
+            <p>A Dronewheel Pro subscription unlocks every module in the plugin, now and as new ones arrive. Sign in to the plugin with your Dronewheel account and it is ready.</p>
+            <div class="btns"><a class="btn ghost" href="/dronewheel/">About Dronewheel</a></div>
+          </div>
+          <div class="card">
+            <h3>More modules on the way</h3>
+            <p>Each one is its own wheel, sold on its own or included with Pro. Modules you own show up in the plugin when you sign in.</p>
+          </div>
+        </div>
+        <!-- THE DOWNLOAD: free to download, its modules unlock with Pro or a purchase. A new version = a new
+             GitHub release on this repo and the two version strings below. (Still the SampleWheel-named 1.0.0
+             until the first Dronewheel build is released.) -->
+        <div class="btns" style="margin-top: 24px">
+          <a class="btn solid" href="https://github.com/Azsheepdog1/wheelverseaudio-site/releases/download/samplewheel-1.0.0/SampleWheel-Setup-1.0.0.exe">Download for Windows</a>
+        </div>
+        <p class="note">Version 1.0.0, 5 MB. VST3 and standalone for Windows 10 and 11. Mac is on the way.<br />
+          Windows may say "Windows protected your PC" the first time: click More info, then Run anyway.</p>
+      </section>
+
+      <section class="block">
+        <p class="cap">SAMPLEWHEEL</p>
+        <div class="grid">
+          <div class="item"><h3>Sample video, not just sound</h3><p>Drop in a video and every pad you hit plays its part of the sound and the picture with it, frame for frame.</p></div>
+          <div class="item"><h3>Twelve pads on a wheel</h3><p>Chop by beats, by hits or evenly, then drag any chop's edges on the waveform. Each pad has its own pitch and level.</p></div>
+          <div class="item"><h3>Four ways to play</h3><p>One-shot, Gate, Repeat and Grain, with the dials each one needs right under the switch.</p></div>
+          <div class="item"><h3>Locked to your tempo</h3><p>Warp the sample to your project's tempo without changing its pitch. Pads play from MIDI, your keyboard or a click.</p></div>
+          <div class="item" style="--dot: var(--blue)"><h3>Start on your phone</h3><p>Sample a video in Dronewheel, then open the same project in the plugin. Chops, settings and gain stay in sync both ways.</p></div>
+          <div class="item" style="--dot: var(--blue)"><h3>Your phone loops, in the DAW</h3><p>Loops you record in SampleWheel on the phone show up as clips you can step through and play on your DAW's grid.</p></div>
+          <div class="item" style="--dot: var(--blue)"><h3>Make a project here, finish it there</h3><p>Turn the sample in the plugin into a new Dronewheel project and carry on with it on your phone.</p></div>
+          <div class="item"><h3>Performance mode</h3><p>The video fills the window with the wheel over it, for playing live or recording a take.</p></div>
+        </div>
+      </section>
+
+      <section class="block">
+        <p class="cap">WHAT YOU NEED</p>
+        <dl class="specs">
+          <dt>System</dt><dd>Windows 10 or 11, 64-bit</dd>
+          <dt>Formats</dt><dd>VST3, and a standalone app</dd>
+          <dt>DAW</dt><dd>Any VST3 host: Studio One, Ableton Live, FL Studio, Reaper, Bitwig, Cubase</dd>
+          <dt>Files</dt><dd>WAV, AIFF, FLAC, MP3, MP4, MOV and M4A, up to 10 minutes</dd>
+          <dt>Account</dt><dd>A Dronewheel account, to unlock modules and sync with your phone</dd>
+        </dl>
+      </section>
+
+      <section class="block">
+        <p class="cap">QUESTIONS</p>
+        <div class="faq">
+          <p><b>Do I need the Dronewheel app?</b><span>No. The plugin works on its own once a module is unlocked. The app adds starting projects on your phone and syncing them.</span></p>
+          <p><b>I already pay for Dronewheel Pro. Do I pay again?</b><span>No. Sign in to the plugin with the same account and every module unlocks.</span></p>
+          <p><b>What if my subscription ends?</b><span>Modules you got with Pro lock again until you renew. Modules you bought stay yours.</span></p>
+          <p><b>I bought SampleWheel before it became a module.</b><span>Nothing changes: sign in to the Dronewheel plugin with the same email and SampleWheel is unlocked.</span></p>
+          <p><b>Does it work on a Mac?</b><span>Not yet. A Mac version is on the way.</span></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot"><div class="wrap">
+      <span>&copy; 2026 Wheelverse Audio</span><span class="sp"></span>
+      <a href="/support/">Support</a>
+      <a href="https://dronewheelprivacy.netlify.app/">Privacy</a>
+      <a href="mailto:support@wheelverseaudio.com">support@wheelverseaudio.com</a>
+    </div></footer>
+    <script>
+      var buy = document.getElementById('buy');
+      if (BUY_URL) {
+        buy.href = BUY_URL;
+        buy.textContent = 'Buy SampleWheel';
+        buy.className = 'btn yellow';
+        buy.removeAttribute('aria-disabled');
+      }
+    </script>
+  </body>
+</html>
