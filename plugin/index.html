@@ -17,7 +17,7 @@
     <link rel="stylesheet" href="/site.css" />
     <script>
       // THE BUY LINK for the whole plugin, every module (empty = "Coming soon"). 2026-12-03: one price, no module sales.
-      var BUY_URL = 'https://buy.stripe.com/3cI3cw9d25WCaZK7qe3ks00'; // Stripe Payment Link, $29, Managed Payments (2026-11-25)
+      var BUY_URL = 'https://buy.stripe.com/3cI3cw9d25WCaZK7qe3ks00'; // Stripe Payment Link, $29.99 since 12.03, Managed Payments (2026-11-25)
     </script>
   </head>
   <body>
@@ -118,7 +118,7 @@
       var buy = document.getElementById('buy');
       if (BUY_URL) {
         buy.href = BUY_URL;
-        buy.textContent = 'Buy SampleWheel';
+        buy.textContent = 'Buy Dronewheel';
         buy.className = 'btn yellow';
         buy.removeAttribute('aria-disabled');
       }

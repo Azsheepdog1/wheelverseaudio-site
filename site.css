@@ -109,3 +109,37 @@ footer.foot .wrap { display: flex; gap: 24px; flex-wrap: wrap; padding-block: 40
 footer.foot .sp { flex: 1; }
 footer.foot a { text-decoration: none; }
 footer.foot a:hover { color: var(--ink); }
+
+/* THE HOME PAGE (2026-12-04, the user: "the app and plugin on one main page clearly explained"):
+   the two side by side, how they work together, which one you need. */
+.hero.center { padding-block: 72px 40px; text-align: center; }
+.hero.center h1, .hero.center p { margin-inline: auto; }
+.hero.center .btns { justify-content: center; margin-top: 28px; }
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; padding-block: 24px 64px; }
+@media (max-width: 860px) { .two { grid-template-columns: minmax(0, 1fr); } }
+.side { background: var(--panel); border: 1px solid var(--line); border-radius: 24px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 20px; }
+.side .shot { height: 300px; overflow: hidden; min-width: 0; display: flex; align-items: flex-end; justify-content: center; padding: 26px 26px 0; background: radial-gradient(ellipse at 50% 100%, rgba(111, 149, 255, 0.16), transparent 70%); }
+.side.plug .shot { align-items: center; padding: 26px; background: radial-gradient(ellipse at 50% 60%, rgba(242, 176, 30, 0.14), transparent 70%); }
+.side .shot .phone { width: 190px; }
+.side.plug .shot img { max-height: 100%; max-width: 100%; min-width: 0; width: auto; object-fit: contain; }
+.side .body { padding: 26px 28px 28px; display: grid; gap: 14px; flex: 1; align-content: start; }
+.side .where { letter-spacing: 0.3em; font-size: 12px; color: var(--muted); margin: 0; }
+.side h2 { font-size: 30px; margin: 0; }
+.side ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; color: var(--muted); }
+.side li::before { content: ''; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--dot); margin-right: 10px; vertical-align: 2px; }
+.side .buy { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-top: 6px; }
+.side .buy b { font-size: 26px; }
+.side .buy span { color: var(--muted); font-size: 14px; }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+@media (max-width: 860px) { .steps { grid-template-columns: 1fr; } }
+.step { border: 1px solid var(--line); border-radius: 18px; padding: 22px; }
+.step .n { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 14px; background: var(--ink); color: var(--bg); margin-bottom: 14px; }
+.step h3 { margin: 0 0 6px; font-size: 18px; }
+.step p { margin: 0; color: var(--muted); }
+.cmp-wrap { overflow-x: auto; }
+table.cmp { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 560px; }
+.cmp th, .cmp td { text-align: left; padding: 14px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.cmp th { font-size: 12px; letter-spacing: 0.28em; color: var(--muted); font-weight: 500; }
+.cmp td:first-child { color: var(--muted); width: 22%; }
+.cmp .a { color: var(--blue); }
+.cmp .p { color: var(--yellow); }
