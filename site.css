@@ -143,3 +143,12 @@ table.cmp { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 
 .cmp td:first-child { color: var(--muted); width: 22%; }
 .cmp .a { color: var(--blue); }
 .cmp .p { color: var(--yellow); }
+
+/* Pro includes the plugin, said loudly (2026-12-04, the user: "i need the fact that it comes with the subscription to be more prominent") */
+.probar { display: flex; align-items: center; gap: 18px; margin: 0 0 8px; padding: 18px 22px; border: 1px solid var(--yellow); border-radius: 18px; background: linear-gradient(90deg, rgba(242,176,30,.16), rgba(111,149,255,.10)); }
+.probar .tag { flex: none; background: var(--yellow); color: #1a1408; font-weight: 700; font-size: 12px; letter-spacing: .2em; padding: 7px 12px; border-radius: 999px; }
+.probar p { margin: 0; color: var(--muted); }
+.probar p b { color: var(--ink); font-size: 18px; display: block; margin-bottom: 2px; }
+@media (max-width: 640px) { .probar { flex-direction: column; align-items: flex-start; } }
+.side .withpro { margin: -4px 0 0; display: inline-flex; align-items: center; gap: 8px; color: var(--yellow); font-weight: 700; font-size: 15px; }
+.side .withpro::before { content: '¹3'; display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--yellow); color: #1a1408; font-size: 12px; }
