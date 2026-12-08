@@ -185,3 +185,5 @@ table.cmp { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 
 .hm-box .btn { flex: 1; justify-content: center; }
 .hm-body > .hm-after { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; min-height: 44px; }
 .hm-after b { color: var(--ink); }
+.hm-two { padding-bottom: 56px; }
+.hm-cmp { max-width: 1040px; margin: 0 auto; padding-bottom: 80px; }
