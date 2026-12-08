@@ -1,127 +1,16 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
     <title>Dronewheel plugin</title>
-    <meta name="description" content="Dronewheel for your DAW: one plugin, a wheel of modules. Start with SampleWheel, the video sampler." />
-    <meta property="og:title" content="Dronewheel plugin" />
-    <meta property="og:description" content="One plugin, a wheel of modules. Start with SampleWheel: chop any video onto twelve pads and play the sound and the picture together in your DAW." />
-    <meta property="og:image" content="https://www.wheelverseaudio.com/samplewheel/plugin-og.jpg" />
-    <meta property="og:url" content="https://www.wheelverseaudio.com/plugin/" />
-    <link rel="icon" href="/get/icon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="/site.css" />
-    <script>
-      // THE BUY LINK for the whole plugin, every module (empty = "Coming soon"). 2026-12-03: one price, no module sales.
-      var BUY_URL = 'https://buy.stripe.com/3cI3cw9d25WCaZK7qe3ks00'; // Stripe Payment Link, $29.99 since 12.03, Managed Payments (2026-11-25)
-    </script>
+    <!-- 2026-12-08: the site is the home page, Support and the account (/app/) only. This old page
+         sends visitors to its part of the home page. -->
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href="https://www.wheelverseaudio.com/#plugin" />
+    <meta http-equiv="refresh" content="0; url=/#plugin" />
+    <script>location.replace('/#plugin');</script>
   </head>
   <body>
-    <header class="nav"><div class="wrap">
-      <a class="brand" href="/">WHEELVERSE AUDIO</a><span class="sp"></span>
-      <a class="link" href="/dronewheel/">Dronewheel</a>
-      <a class="link" href="/plugin/" aria-current="page">Plugin</a>
-      <a class="link" href="/support/">Support</a>
-      <a class="pill" href="/app/">Sign in</a>
-    </div></header>
-
-    <main class="wrap">
-      <section class="hero">
-        <p class="kicker"><b style="color: var(--yellow)">DRONE</b>WHEEL PLUGIN</p>
-        <h1>One plugin, a wheel of modules.</h1>
-        <p>Dronewheel for your DAW. Every module, played from one window, for one price. It starts with SampleWheel, the video sampler.</p>
-        <p><b>Try every module for 7 days.</b> Sign in to the plugin with a Dronewheel account and your trial starts.</p>
-      </section>
-      <img class="plugin" src="/img/dronewheel-plugin.png" width="1189" height="892" alt="The Dronewheel plugin with the SampleWheel module open: a wheel of twelve pads round a video, the chop and play mode dials, the waveform and the phone project's clips." />
-
-      <section class="block" style="margin-top: 64px">
-        <p class="cap">MODULES</p>
-        <div class="cards">
-          <div class="card">
-            <p class="kicker" style="margin: 0"><b style="color: var(--yellow)">DRONE</b>WHEEL</p>
-            <h3>The whole plugin</h3>
-            <p>Every module, now and as new ones arrive. It starts with SampleWheel: chop any video onto a wheel of twelve pads and play the sound and the picture together.</p>
-            <div class="price">$29.99 <small>one time</small></div>
-            <p>Yours to keep, with every update. Sign in with the email you buy with.</p>
-            <div class="btns"><a class="btn" id="buy" aria-disabled="true">Coming soon</a></div>
-          </div>
-          <div class="card">
-            <h3>Every module with Dronewheel Pro</h3>
-            <p>A Dronewheel Pro subscription unlocks every module in the plugin, now and as new ones arrive. Sign in to the plugin with your Dronewheel account and it is ready.</p>
-            <div class="btns"><a class="btn ghost" href="/dronewheel/">About Dronewheel</a></div>
-          </div>
-          <div class="card">
-            <h3>More modules on the way</h3>
-            <p>Each one is its own wheel, and every one comes with the plugin. New modules show up in the plugin when you update.</p>
-          </div>
-        </div>
-        <!-- THE DOWNLOAD: its modules unlock with the 7-day trial, Pro or a purchase. A new version = a new
-             GitHub release on this repo and the version strings below. (Dronewheel 1.0.0, 2026-12-03:
-             SampleWheel only, DJWheel is not in release builds yet.) -->
-        <div class="btns" style="margin-top: 24px">
-          <a class="btn solid" href="https://github.com/Azsheepdog1/wheelverseaudio-site/releases/download/dronewheel-1.0.1/Dronewheel-Setup-1.0.1.exe">Download for Windows</a>
-          <a class="btn solid" href="https://github.com/Azsheepdog1/wheelverseaudio-site/releases/download/dronewheel-1.0.1/Dronewheel-1.0.1.pkg">Download for Mac</a>
-        </div>
-        <p class="note">Version 1.0.1. Windows: VST3 and standalone, Windows 10 and 11, 8 MB. Mac: VST3, AU and standalone, macOS 11 or later, Apple silicon and Intel.<br />
-          Windows may say "Windows protected your PC" the first time: click More info, then Run anyway.</p>
-      </section>
-
-      <section class="block">
-        <p class="cap">SAMPLEWHEEL</p>
-        <div class="grid">
-          <div class="item"><h3>Sample video, not just sound</h3><p>Drop in a video and every pad you hit plays its part of the sound and the picture with it, frame for frame.</p></div>
-          <div class="item"><h3>Twelve pads on a wheel</h3><p>Chop by beats, by hits or evenly, then drag any chop's edges on the waveform. Each pad has its own pitch and level.</p></div>
-          <div class="item"><h3>Four ways to play</h3><p>One-shot, Gate, Repeat and Grain, with the dials each one needs right under the switch.</p></div>
-          <div class="item"><h3>Locked to your tempo</h3><p>Warp the sample to your project's tempo without changing its pitch. Pads play from MIDI, your keyboard or a click.</p></div>
-          <div class="item" style="--dot: var(--blue)"><h3>Start on your phone</h3><p>Sample a video in Dronewheel, then open the same project in the plugin. Chops, settings and gain stay in sync both ways.</p></div>
-          <div class="item" style="--dot: var(--blue)"><h3>Your phone loops, in the DAW</h3><p>Loops you record in SampleWheel on the phone show up as clips you can step through and play on your DAW's grid.</p></div>
-          <div class="item" style="--dot: var(--blue)"><h3>Make a project here, finish it there</h3><p>Turn the sample in the plugin into a new Dronewheel project and carry on with it on your phone.</p></div>
-          <div class="item"><h3>Performance mode</h3><p>The video fills the window with the wheel over it, for playing live or recording a take.</p></div>
-        </div>
-      </section>
-
-      <section class="block">
-        <p class="cap">WHAT YOU NEED</p>
-        <dl class="specs">
-          <dt>System</dt><dd>Windows 10 or 11, 64-bit. macOS 11 or later, Apple silicon or Intel.</dd>
-          <dt>Formats</dt><dd>VST3 and a standalone app. AU on the Mac too.</dd>
-          <dt>DAW</dt><dd>Any VST3 or AU host: Studio One, Ableton Live, FL Studio, Logic Pro, Reaper, Bitwig, Cubase</dd>
-          <dt>Files</dt><dd>WAV, AIFF, FLAC, MP3, MP4, MOV and M4A, up to 10 minutes</dd>
-          <dt>Account</dt><dd>A Dronewheel account, to unlock the plugin and sync with your phone</dd>
-        </dl>
-      </section>
-
-      <section class="block">
-        <p class="cap">QUESTIONS</p>
-        <div class="faq">
-          <p><b>How does the trial work?</b><span>Sign in to the plugin with a Dronewheel account and every module is unlocked for 7 days. One trial per account. After that, buy the plugin or use Dronewheel Pro.</span></p>
-          <p><b>Do I need the Dronewheel app?</b><span>No. The plugin works on its own once a module is unlocked. The app adds starting projects on your phone and syncing them.</span></p>
-          <p><b>I already pay for Dronewheel Pro. Do I pay again?</b><span>No. Sign in to the plugin with the same account and every module unlocks.</span></p>
-          <p><b>What if my subscription ends?</b><span>The plugin locks again until you renew or buy it. If you bought it, it stays yours.</span></p>
-          <p><b>I bought SampleWheel before it became a module.</b><span>You own the whole plugin. Sign in to Dronewheel with the same email and every module is unlocked.</span></p>
-          <p><b>Does it work on a Mac?</b><span>Yes. The Mac download has the VST3, an AU for Logic and GarageBand, and the standalone app.</span></p>
-        </div>
-      </section>
-    </main>
-
-    <footer class="foot"><div class="wrap">
-      <span>&copy; 2026 Wheelverse Audio</span><span class="sp"></span>
-      <a href="/support/">Support</a>
-      <a href="https://dronewheelprivacy.netlify.app/">Privacy</a>
-      <a href="mailto:support@wheelverseaudio.com">support@wheelverseaudio.com</a>
-    </div></footer>
-    <script>
-      var buy = document.getElementById('buy');
-      if (BUY_URL) {
-        buy.href = BUY_URL;
-        buy.textContent = 'Buy Dronewheel';
-        buy.className = 'btn yellow';
-        buy.removeAttribute('aria-disabled');
-      }
-    </script>
-    <script src="/nav.js"></script>
+    <p><a href="/#plugin">wheelverseaudio.com</a></p>
   </body>
 </html>
