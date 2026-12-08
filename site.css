@@ -152,3 +152,4 @@ table.cmp { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 
 @media (max-width: 640px) { .probar { flex-direction: column; align-items: flex-start; } }
 .side .withpro { margin: -4px 0 0; display: inline-flex; align-items: center; gap: 8px; color: var(--yellow); font-weight: 700; font-size: 15px; }
 .side .withpro::before { content: '¹3'; display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--yellow); color: #1a1408; font-size: 12px; }
+.beta { display: inline-block; vertical-align: middle; font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 2px 7px; border-radius: 999px; border: 1px solid var(--edge); color: var(--muted); }
