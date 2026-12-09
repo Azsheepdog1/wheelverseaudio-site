@@ -187,3 +187,6 @@ table.cmp { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 
 .hm-after b { color: var(--ink); }
 .hm-two { padding-bottom: 56px; }
 .hm-cmp { max-width: 1040px; margin: 0 auto; padding-bottom: 80px; }
+
+/* the plugin's version under its downloads (the user, 12.09) */
+.hm-box .hm-ver { font-size: 12.5px; text-align: center; margin-top: -2px; }
