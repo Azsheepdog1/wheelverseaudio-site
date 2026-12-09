@@ -188,5 +188,6 @@ table.cmp { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 
 .hm-two { padding-bottom: 56px; }
 .hm-cmp { max-width: 1040px; margin: 0 auto; padding-bottom: 80px; }
 
-/* the plugin's version under its downloads (the user, 12.09) */
-.hm-box .hm-ver { font-size: 12.5px; text-align: center; margin-top: -2px; }
+/* the plugin's version, a small tag by its heading (the user, 12.09, mockup A: a line under the
+   downloads made the plugin card taller than the app's) */
+.hm-vtag { font-size: 12px; font-weight: 600; color: var(--muted); border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 999px; padding: 2px 9px; margin-left: 10px; vertical-align: middle; letter-spacing: 0.02em; }
