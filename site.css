@@ -191,3 +191,7 @@ table.cmp { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 
 /* the plugin's version, a small tag by its heading (the user, 12.09, mockup A: a line under the
    downloads made the plugin card taller than the app's) */
 .hm-vtag { font-size: 12px; font-weight: 600; color: var(--muted); border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 999px; padding: 2px 9px; margin-left: 10px; vertical-align: middle; letter-spacing: 0.02em; }
+/* the Windows warning link by the version tag (the user, 12.09, mockup A) - goes to Support's answer */
+.hm-wwarn { font-size: 12px; font-weight: 600; color: var(--muted); margin-left: 8px; vertical-align: middle; text-decoration: underline; text-underline-offset: 2px; }
+.hm-wwarn:hover { color: var(--text, #fff); }
+#windows-warning { scroll-margin-top: 90px; }
