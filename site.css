@@ -195,3 +195,12 @@ table.cmp { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 
 .hm-wwarn { font-size: 12px; font-weight: 600; color: var(--muted); margin-left: 8px; vertical-align: middle; text-decoration: underline; text-underline-offset: 2px; }
 .hm-wwarn:hover { color: var(--text, #fff); }
 #windows-warning { scroll-margin-top: 90px; }
+
+/* TERMS AND PRIVACY (12.10): long text in the site's FAQ voice. */
+.terms { max-width: 720px; }
+.terms h2 { font-size: 18px; margin: 30px 0 6px; }
+.terms h2:first-child { margin-top: 0; }
+.terms p, .terms li { color: var(--muted); margin: 0 0 10px; }
+.terms ul { margin: 0 0 10px; padding-left: 1.2em; }
+.terms b { color: var(--ink); }
+.legal .hero { padding-block: 64px 40px; }
