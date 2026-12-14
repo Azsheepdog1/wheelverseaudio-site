@@ -1,6 +1,6 @@
 {
-  "version": "1.0.5",
-  "windows": "https://github.com/Azsheepdog1/wheelverseaudio-site/releases/download/dronewheel-1.0.5/Dronewheel-Setup-1.0.5.exe",
-  "mac": "https://github.com/Azsheepdog1/wheelverseaudio-site/releases/download/dronewheel-1.0.5/Dronewheel-1.0.5.pkg",
+  "version": "1.0.6",
+  "windows": "https://github.com/Azsheepdog1/wheelverseaudio-site/releases/download/dronewheel-1.0.6/Dronewheel-Setup-1.0.6.exe",
+  "mac": "https://github.com/Azsheepdog1/wheelverseaudio-site/releases/download/dronewheel-1.0.6/Dronewheel-1.0.6.pkg",
   "page": "https://www.wheelverseaudio.com/#plugin"
 }
