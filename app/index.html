@@ -14,5 +14,30 @@
   </head>
   <body>
     <div id="root"></div>
+    <!-- VISITS (GoatCounter, no cookies; the privacy page says so). Only the SCREEN is counted -
+         /app/, /app/projects, /app/project, /app/buy - never the address itself: it can carry
+         sign-in tokens and, from the plugin's Buy, an email. Counted again when the screen changes. -->
+    <script>
+      window.goatcounter = { no_onload: true };
+      (function () {
+        var last = '';
+        function screen() {
+          var r = (location.hash || '#/').replace(/^#\/?/, '').split(/[/?&#=]/)[0];
+          if (/[?&]buy=/.test(location.search)) r = 'buy';
+          var names = { '': '', app: 'projects', p: 'project', buy: 'buy' };
+          return '/app/' + (names.hasOwnProperty(r) ? names[r] : 'other');
+        }
+        function count() {
+          var path = screen();
+          if (path === last || !window.goatcounter || !window.goatcounter.count) return;
+          var ref = !last && document.referrer.indexOf(location.host) < 0 ? document.referrer.split('?')[0] : '';
+          last = path;
+          window.goatcounter.count({ path: path, title: 'Wheelverse Audio', referrer: ref });
+        }
+        window.addEventListener('hashchange', count);
+        window.addEventListener('load', function () { setTimeout(count, 0); });
+      })();
+    </script>
+    <script data-goatcounter="https://wheelverseaudio.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   </body>
 </html>
